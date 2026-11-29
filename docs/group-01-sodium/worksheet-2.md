@@ -123,7 +123,7 @@ Represents the committee responsible for evaluating and approving submitted requ
 **Class Name:** OTC Form
 
 **Purpose:**  
-__________________________________________________
+Represents the committee responsible for evaluating and approving submitted requests
 
 #### Attributes
 
@@ -137,10 +137,7 @@ __________________________________________________
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|send_email() |The approved OTC forms are emailed to the students and teachers |
 
 ---
 
@@ -156,12 +153,11 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| 1 |Student |Assosciation |OTC_Form |A student files/submits the OTC form |
+| 2 |Management_Committee |Assosciation |OTC_Form |The MANCOM reviews and approves/rejects the OTC form |
+| 3 |OTC_Form |Assosciation |Teacher |The approved OTC form is emailed to the teacher |
+| 4 |OTC_Form |Composition |Student |An OTC form belongs to a student. It can’t exist without a student request |
+| 5 |OTC_Form |Assosciation |Student |The approved OTC form is emailed to the students |
 
 ### Relationship Types
 
