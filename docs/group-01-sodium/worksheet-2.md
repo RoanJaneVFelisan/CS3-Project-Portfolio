@@ -58,8 +58,8 @@ Not every object needs to become a class. Choose only the objects that are impor
 | No. | Class | What does it represent? |
 |:---:|---|---|
 | 1 |Student |The primary users of this system |
-| 2 |Management_Committee |The ones receiving the requests submitted by the students |
-| 3 |OTC_Form |The object being interacted with by the students and MANCOM |
+| 2 |ManagementCommittee |The ones receiving the requests submitted by the students |
+| 3 |OTCForm |The object being interacted with by the students and MANCOM |
 
 ---
 
@@ -82,7 +82,7 @@ Represents the student requesting an OTC approval
 |name: str|Full name of the student|
 |sex: str |Biological sex|
 |age: int |Age of the student|
-|grade_&_section: str |Grade and section assigned to the student|
+|grade_section: str |Grade and section assigned to the student|
 
 #### Methods
 
@@ -95,7 +95,7 @@ Represents the student requesting an OTC approval
 
 ### Class No. 2
 
-**Class Name:** Management Committee
+**Class Name:** ManagementCommittee
 
 **Purpose:**  
 Represents the committee responsible for evaluating and approving submitted requests
@@ -120,18 +120,23 @@ Represents the committee responsible for evaluating and approving submitted requ
 
 ### Class No. 3
 
-**Class Name:** OTC Form
+**Class Name:** OTCForm
 
 **Purpose:**  
-Represents the committee responsible for evaluating and approving submitted requests
+Represents the over-the-curfew request record itself
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
 |form_id: str |Unique identifier for each OTC Form |
-|student_id_number: str |	Identifies the student who submitted the form. |
 |status: str |Current approval status of the form |
+|activity: str |Specific event/activity requested |
+|schedule: list |Date and time when the activity will take place| 
+|teacher_overseeing: str |Full name of the teacher |
+|venue: str |Locations where the activity will take place |
+|facilities_to_be_used: str|List of equipment, rooms, facilities, or materials needed for the activity |
+|list_of_students: list| Full name, grade and section of the students |
 
 #### Methods
 
@@ -153,11 +158,11 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 |Student |Assosciation |OTC_Form |A student files/submits the OTC form |
-| 2 |Management_Committee |Assosciation |OTC_Form |The MANCOM reviews and approves/rejects the OTC form |
-| 3 |OTC_Form |Assosciation |Teacher |The approved OTC form is emailed to the teacher |
+| 1 |Student |Association |OTC_Form |A student files/submits the OTC form |
+| 2 |Management_Committee |Association |OTC_Form |The MANCOM reviews and approves/rejects the OTC form |
+| 3 |OTC_Form |Association |Teacher |The approved OTC form is emailed to the teacher |
 | 4 |OTC_Form |Composition |Student |An OTC form belongs to a student. It can’t exist without a student request |
-| 5 |OTC_Form |Assosciation |Student |The approved OTC form is emailed to the students |
+| 5 |OTC_Form |Association |Student |The approved OTC form is emailed to the students |
 
 ### Relationship Types
 
