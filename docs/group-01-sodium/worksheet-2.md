@@ -137,7 +137,7 @@ Represents the over-the-curfew request record itself
 |schedule: list |Date and time when the activity will take place| 
 |teacher_overseeing: str |Full name of the teacher |
 |venue: str |Locations where the activity will take place |
-|facilities_to_be_used: str|List of equipment, rooms, facilities, or materials needed for the activity |
+|facilities_to_be_used: list|List of equipment, rooms, facilities, or materials needed for the activity |
 |list_of_students: list| Full name, grade and section of the students |
 
 #### Methods
