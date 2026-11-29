@@ -60,6 +60,7 @@ Not every object needs to become a class. Choose only the objects that are impor
 | 1 |Student |The primary users of this system |
 | 2 |ManagementCommittee |The ones receiving the requests submitted by the students |
 | 3 |OTCForm |The object being interacted with by the students and MANCOM |
+| 4 |Teacher |The supervising or notified teacher distinct from the Management Committee |
 
 ---
 
@@ -167,7 +168,7 @@ Represents a teacher involved in supervising activities or receiving OTC request
 | Method Name | What does it do? |
 |---|---|
 |receive_notification() |Receives updates or approval notices regarding an OTC form |
-|view_status() |Allows student to check the current approval status of their form |
+|view_status() |Allows teacher to check the current approval status of their form |
 
 ---
 
@@ -183,11 +184,11 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 |Student |Association |OTC_Form |A student files/submits the OTC form |
-| 2 |Management_Committee |Association |OTC_Form |The MANCOM reviews and approves/rejects the OTC form |
-| 3 |OTC_Form |Association |Teacher |The approved OTC form is emailed to the teacher |
-| 4 |OTC_Form |Association |Student |The approved OTC form is emailed to the students |
-| 5 |OTC_Form |Composition |Student |An OTC form belongs to a student. It can’t exist without a student request |
+| 1 |Student |Association |OTCForm |A student files/submits the OTC form |
+| 2 |ManagementCommittee |Association |OTCForm |The MANCOM reviews and approves/rejects the OTC form |
+| 3 |OTCForm |Association |Teacher |The approved OTC form is emailed to the teacher |
+| 4 |OTCForm |Association |Student |The approved OTC form is emailed to the students |
+| 5 |OTCForm |Composition |Student |An OTC form belongs to a student. It can’t exist without a student request |
 
 ### Relationship Types
 
