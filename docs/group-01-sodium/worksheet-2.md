@@ -188,7 +188,6 @@ Determine how your identified classes are related to one another.
 | 2 |ManagementCommittee |Association |OTCForm |The MANCOM reviews and approves/rejects the OTC form |
 | 3 |OTCForm |Association |Teacher |The approved OTC form is emailed to the teacher |
 | 4 |OTCForm |Association |Student |The approved OTC form is emailed to the students |
-| 5 |OTCForm |Composition |Student |An OTC form belongs to a student. It can’t exist without a student request |
 
 ### Relationship Types
 
