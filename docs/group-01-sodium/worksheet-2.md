@@ -88,8 +88,9 @@ Represents the student requesting an OTC approval
 
 | Method Name | What does it do? |
 |---|---|
-|file_OTC()|It allows a student to file an OTC Form|
-|view_status()|Allows student to check the current approval status of their form|
+|file_OTC() |It allows a student to file an OTC Form
+|receive_notification() |Receives updates or approval notices regarding an OTC form |
+|view_status() |Allows student to check the current approval status of their form |
 
 ---
 
@@ -146,6 +147,30 @@ Represents the over-the-curfew request record itself
 
 ---
 
+### Class No. 4
+
+**Class Name:** Teacher
+
+**Purpose:**  
+Represents a teacher involved in supervising activities or receiving OTC request status updates
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|teacher_id: str |Unique identifier for each teacher |
+|name: str |Full name of the teacher |
+|department: str |Department or subject area the teacher belongs to |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|receive_notification() |Receives updates or approval notices regarding an OTC form |
+|view_status() |Allows student to check the current approval status of their form |
+
+---
+
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
 **Reminder:** Keep your project simple. Avoid creating unnecessary classes.
@@ -161,8 +186,8 @@ Determine how your identified classes are related to one another.
 | 1 |Student |Association |OTC_Form |A student files/submits the OTC form |
 | 2 |Management_Committee |Association |OTC_Form |The MANCOM reviews and approves/rejects the OTC form |
 | 3 |OTC_Form |Association |Teacher |The approved OTC form is emailed to the teacher |
-| 4 |OTC_Form |Composition |Student |An OTC form belongs to a student. It can’t exist without a student request |
-| 5 |OTC_Form |Association |Student |The approved OTC form is emailed to the students |
+| 4 |OTC_Form |Association |Student |The approved OTC form is emailed to the students |
+| 5 |OTC_Form |Composition |Student |An OTC form belongs to a student. It can’t exist without a student request |
 
 ### Relationship Types
 
