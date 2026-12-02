@@ -31,9 +31,9 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Student - OTCForm (1 to 0..*) | One student can file zero or more OTC Forms, but each OTC Form must belong to exactly one student. |
+| ManagementCommittee - OTCForm (1 to 0..*) | The Management Committee can review, approve, or reject zero or more OTC Forms. Each OTC Form is handled by it.  |
+| Teacher - OTCForm (0..* to 0..*) | A teacher can oversee zero or more OTC Forms, and an OTC Form can have zero or more teachers assigned to oversee it. This is a many-to-many relationship. |
 
 #### C. Overall Design Explanation
 
