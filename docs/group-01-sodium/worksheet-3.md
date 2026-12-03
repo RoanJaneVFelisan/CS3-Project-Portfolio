@@ -1,4 +1,3 @@
-<img width="1028" height="1322" alt="image" src="https://github.com/user-attachments/assets/44826d37-08ac-4090-81c2-95953c8e5681" />
 # WORKSHEET 3
 
 ## UML Class Diagram, Design Explanation, and Approval
@@ -16,6 +15,7 @@ Your diagram should include:
 - Appropriate UML notation
 - Multiplicity/cardinality, where appropriate
 
+<img width="1028" height="1322" alt="image" src="https://github.com/user-attachments/assets/44826d37-08ac-4090-81c2-95953c8e5681" />
 ---
 
 ### 2. Explain Your Class Diagram
