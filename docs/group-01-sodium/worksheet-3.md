@@ -24,7 +24,7 @@ Your diagram should include:
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|  |  |  |
+| Student | It represents the student body, the primary group that will use the system. | They are the main users who will interact with the process. |
 |  |  |  |
 |  |  |  |
 
