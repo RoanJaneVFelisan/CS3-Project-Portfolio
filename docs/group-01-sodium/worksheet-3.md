@@ -25,7 +25,7 @@ Your diagram should include:
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
 | Student | It represents the student body, the primary group that will use the system. | They are the main users who will interact with the process. |
-|  |  |  |
+| Management Committee | Represents the committee responsible for evaluating, reviewing, and approving submitted over-the-curfew requests, including the reviewer's name, position, and department. | It is needed to manage the review and decision-making process—allowing authorized members to verify the details of a submitted OTC form and officially update its status to approved or rejected. |
 |  |  |  |
 
 #### B. Explain Your Relationships
