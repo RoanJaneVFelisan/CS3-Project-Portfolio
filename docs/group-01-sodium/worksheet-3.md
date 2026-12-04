@@ -39,3 +39,9 @@ Your diagram should include:
 #### C. Overall Design Explanation
 
 Explain briefly how your classes work together in your proposed system.
+
+OTCForm sits at the center of the system and holds all the details of a request to stay past curfew.
+Filing: A Student submits an OTCForm with details like the activity, schedule, venue, facilities, and participating students.
+Supervision: Assigned Teachers are linked to the OTCForm to oversee the activity and track its progress.
+Review & Approval: The ManagementCommittee evaluates the OTCForm and updates its status to approved or rejected.
+Notifications: The OTCForm sends email updates, allowing both the Student and Teacher to receive notifications and view the current status. 
